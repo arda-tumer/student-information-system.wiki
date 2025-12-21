@@ -3,13 +3,13 @@
 ## Week 1 Checklist – Project Setup
 
 ### Repository & Planning
-- [ ] GitHub repository created with school emails
-- [ ] Initial project structure planned
-- [ ] README.md added
-- [ ] CONTRIBUTING.md added
-- [ ] Branch strategy defined (`main`, `develop`, `feature/*`)
-- [ ] Project board created
-- [ ] Initial milestones created
+```- [ ] GitHub repository created with school emails```
+```- [ ] Initial project structure planned```
+```- [ ] README.md added```
+```- [ ] CONTRIBUTING.md added```
+```- [ ] Branch strategy defined (`main`, `develop`, `feature/*`)```
+```- [ ] Project board created```
+```- [ ] Initial milestones created```
 
 ### Documentation
 - [ ] Docker requirements documented
