@@ -25,3 +25,16 @@
 - [x] All Week 1 goals completed
 
 ✅ Project is on track.
+
+## Team Member Contribution Analysis
+### Project Manager – arda-tumer: 
+- Repository setup
+- add team
+- initial documentation
+### Docker and Dev DevOps Engineer – arda-tumer: 
+-Docker requirements documentation
+- CI pipeline research
+- Docker Hub account creation
+### Student 3 – MahammadHasanli1: 
+- Project structure planning
+- C++ dependencies research
