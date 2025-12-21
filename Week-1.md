@@ -3,25 +3,25 @@
 ## Week 1 Checklist – Project Setup
 
 ### Repository & Planning
-- [ ] GitHub repository created with school emails
-- [ ] Initial project structure planned
-- [ ] README.md added
-- [ ] CONTRIBUTING.md added
-- [ ] Branch strategy defined (`main`, `develop`, `feature/*`)
-- [ ] Project board created
-- [ ] Initial milestones created
+- [x] GitHub repository created with school emails
+- [x] Initial project structure planned
+- [x] README.md added
+- [x] CONTRIBUTING.md added
+- [x] Branch strategy defined (`main`, `develop`, `feature/*`)
+- [x] Project board created
+- [x] Initial milestones created
 
 ### Documentation
-- [ ] Docker requirements documented
-- [ ] CI pipeline research documented
-- [ ] Decision Log initialized
-- [ ] Team roles documented
+- [x] Docker requirements documented
+- [x] CI pipeline research documented
+- [x] Decision Log initialized
+- [x] Team roles documented
 
 ### GitHub Activity
-- [ ] At least 1 Issue opened per team member
-- [ ] At least 1 PR opened and merged
+- [x] At least 1 Issue opened per team member
+- [x] At least 1 PR opened and merged
 
 ### Status
-- [ ] All Week 1 goals completed
+- [x] All Week 1 goals completed
 
 ✅ Project is on track.
