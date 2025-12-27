@@ -35,6 +35,6 @@
 -Docker requirements documentation
 - CI pipeline research
 - Docker Hub account creation
-### Student 3 – MahammadHasanli1: 
+### C++ Developer – MahammadHasanli1: 
 - Project structure planning
 - C++ dependencies research
