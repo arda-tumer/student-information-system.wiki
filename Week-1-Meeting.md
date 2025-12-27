@@ -3,9 +3,6 @@
 - **Date:** 21/11/2025
 - **Topic:** Project Planning
 - **Communication:** Online
-## Attendees
-- Arda Tümer — Project Manager / DevOps Engineer 
-- Mahammad Hasanli — C++ Developer
 ## Objectives
 - Assign roles & responsibilities.
 - Define initial project structure.
