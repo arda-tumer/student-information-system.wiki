@@ -1,4 +1,3 @@
-# Week 1 Meeting
 ## Meeting Information
 - **Week:** 1
 - **Date:** 21/11/2025
