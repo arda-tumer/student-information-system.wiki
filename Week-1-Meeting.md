@@ -1,6 +1,6 @@
 ## Meeting Information
 - **Week:** 1
-- **Date:** 21/11/2025
+- **Date:** 21/12/2025
 - **Topic:** Project Planning
 - **Communication:** Online
 ## Objectives
