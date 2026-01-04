@@ -35,7 +35,7 @@
 
 ### Task Planning
 | Task | Owner | Role |
-| ---- | ----- | ---- |
+| :---- | :-----: | :----: |
 | Configure PostgreSQL container | Arda Tümer | Docker & DevOps Engineer |
 | Create C++ application Dockerfile | Arda Tümer | Docker & DevOps Engineer |
 | Write docker-compose.yml | Arda Tümer | Docker & DevOps Engineer |
