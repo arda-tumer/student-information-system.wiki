@@ -32,17 +32,17 @@
 **Docker setup successfully established. :shipit:**
 
 ## Team Member Contribution Analysis
-## Project Manager – arda-tumer.
+### Project Manager – arda-tumer.
 - Managed Docker-related GitHub issues and PRs.
 - Ensured Week 2 requirements alignment.
 
-## Docker & DevOps Engineer – arda-tumer
+### Docker & DevOps Engineer – arda-tumer
 - Created Dockerfiles for application and database.
 - Configured Docker Compose orchestration.
 - Set up Docker Hub repositories and pushed images.
 - Validated container startup and logs.
 
-## C++ Developer – MahammadHasanli1
+### C++ Developer – MahammadHasanli1
 - Prepared groundwork for database connection testing
 - Worked on Week 3 objectives.
 
