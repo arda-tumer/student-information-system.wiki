@@ -43,25 +43,17 @@
 - Weekly merge from `develop` to `main` (except for small changes).
 
 - Issues and Project Board used for task tracking.
-### 5. Week 1 Task Planning
-**Assigned Tasks**
 
-- **Student 1**
-
-    - Initialize repository.
-    - Create README.md and CONTRIBUTING.md
-    - Set up Wiki and templates
-
-- **Student 2**
-    - Document Docker requirements
-    - Research CI/CD pipeline
-
-- **Student 3**
-
-    - Research C++ dependencies
-
-    - Design application folder structure
-
-    - Plan database integration
+### 5. Task Planning
+| Task | Owner | Role |
+| :---- | :-----: | :----: |
+| Initialize repository | Arda Tümer | Project Manager |
+| Create README.md and CONTRIBUTING.md | Arda Tümer | Project Manager |
+| Setup Wiki and templates | Arda Tümer | Project Manager |
+| Document Docker requirements | Arda Tümer | Docker & DevOps Engineer |
+| Research CI/CD pipeline | Arda Tümer | Docker & DevOps Engineer |
+| Research C++ dependencies | Mahammad Hasanli | C++ Developer |
+| Design application folder structure | Mahammad Hasanli | C++ Developer |
+| Plan database integration | Mahammad Hasanli | C++ Developer |
 
 **All tasks to be tracked via GitHub Issues.**
