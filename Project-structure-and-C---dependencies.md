@@ -69,23 +69,26 @@ This page documents the C++ libraries, tools, and build systems selected for the
 * libpqxx-dev 
 * clang-format
 
-# Project Structure
-```student_information_system/
-├── include/
-│   ├── database.h
-│   └── student.h
-│
-├── src/
-│   ├── database.cpp
-│   ├── student.cpp
-│   └── Main.cpp
-│
-├── docs/
-│   ├── CONTRIBUTION.md
-│   ├── CI_PIPELINE_RESEARCH.md 
-│   └── DOCKER_REQUIREMENTS.md
-│
-├── CMakeLists.txt
-├── .gitignore
-└── README.md
+
+## Project Structure
+```text
+student-information-system/
+├── .github/
+│   ├── ISSUE_TEMPLATE/   # Issue templates
+│   ├── templates/        # Other templates 
+│   └── workflows/        # GitHub Actions CI/CD pipelines
+├── include/              # Header files
+├── src/                  # Source files
+├── tests/                # Unit and integration tests
+├── docker/               # Docker-related files
+│   ├── Dockerfile        # C++ application container
+│   ├── Dockerfile.db     # PostgreSQL container
+│   ├── docker.env        # Docker environment variables
+│   └── init.sql          # Initial database schema
+├── docs/                 # Project documentation
+├── CONTRIBUTING.md       # Contribution guidelines
+├── docker-compose.yml    # Container orchestration
+├── .dockerignore
+├── LICENSE               # MIT License
+└── README.md             # Project overview
 ```
