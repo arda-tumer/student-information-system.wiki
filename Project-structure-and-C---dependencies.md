@@ -89,6 +89,7 @@ student-information-system/
 ├── CONTRIBUTING.md       # Contribution guidelines
 ├── docker-compose.yml    # Container orchestration
 ├── .dockerignore
+├── .env
 ├── LICENSE               # MIT License
 └── README.md             # Project overview
 ```
